@@ -1,0 +1,6 @@
+{
+    "max_cpu": 85,
+    "max_ram": 90,
+    "max_disk": 90,
+    "critical_ports": [21, 23, 445, 3389, 4444]
+}

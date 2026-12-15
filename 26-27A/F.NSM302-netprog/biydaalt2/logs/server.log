@@ -1,0 +1,56 @@
+2026-12-11 13:51:24,511 - INFO - Server listening on wss://127.0.0.1:51543
+2026-12-11 13:51:34,014 - INFO - Client connected from 127.0.0.1:34156
+2026-12-11 13:51:34,015 - INFO - Received auth request for user 'bob' from 127.0.0.1:34156
+2026-12-11 13:51:34,015 - WARNING - Authentication failed for 'bob' (127.0.0.1:34156)
+2026-12-11 13:51:34,016 - INFO - Client disconnected (127.0.0.1:34156) - code=1008, reason=Unauthorized
+2026-12-11 13:52:10,736 - INFO - Client connected from 127.0.0.1:41976
+2026-12-11 13:52:10,737 - INFO - Received auth request for user 'bob' from 127.0.0.1:41976
+2026-12-11 13:52:10,737 - INFO - Authentication succeeded for 'bob' (127.0.0.1:41976)
+2026-12-11 13:52:11,854 - INFO - Received 'telemetry' from 127.0.0.1:41976
+2026-12-11 13:52:17,954 - INFO - Received 'telemetry' from 127.0.0.1:41976
+2026-12-14 18:16:11,950 - INFO - Server listening on wss://127.0.0.1:51543
+2026-12-14 18:16:17,085 - INFO - Client connected from 127.0.0.1:34060
+2026-12-14 18:16:17,086 - INFO - Received auth request for user 'bob' from 127.0.0.1:34060
+2026-12-14 18:16:17,086 - INFO - Authentication succeeded for 'bob' (127.0.0.1:34060)
+2026-12-14 18:16:18,175 - INFO - Received 'telemetry' from 127.0.0.1:34060
+2026-12-14 18:16:18,183 - WARNING - Risk CRITICAL on debian: Critical open ports: 21
+2026-12-14 18:16:24,226 - INFO - Received 'telemetry' from 127.0.0.1:34060
+2026-12-14 18:16:24,234 - WARNING - Risk CRITICAL on debian: Critical open ports: 21
+2026-12-14 18:16:28,971 - INFO - Client disconnected (127.0.0.1:34060) - code=1006, reason=
+2026-12-14 18:34:37,662 - INFO - Server listening on wss://127.0.0.1:51543
+2026-12-14 18:34:45,448 - INFO - Client connected from 127.0.0.1:35486
+2026-12-14 18:34:45,449 - INFO - Received auth request for user 'bob' from 127.0.0.1:35486
+2026-12-14 18:34:45,449 - INFO - Authentication succeeded for 'bob' (127.0.0.1:35486)
+2026-12-14 18:34:46,492 - INFO - Received 'telemetry' from 127.0.0.1:35486
+2026-12-14 18:34:46,499 - WARNING - Risk CRITICAL on debian: Critical open ports: 21
+2026-12-14 18:34:52,542 - INFO - Received 'telemetry' from 127.0.0.1:35486
+2026-12-14 18:34:52,550 - WARNING - Risk CRITICAL on debian: Critical open ports: 21
+2026-12-14 18:34:57,179 - INFO - Client disconnected (127.0.0.1:35486) - code=1006, reason=
+2026-12-14 19:04:09,316 - INFO - Server listening on wss://127.0.0.1:51543
+2026-12-14 19:05:14,318 - INFO - Server listening on wss://0.0.0.0:51543
+2026-12-14 19:10:29,300 - INFO - Server listening on wss://0.0.0.0:51543
+2026-12-14 19:11:10,821 - INFO - Server listening on wss://0.0.0.0:51543
+2026-12-14 19:11:16,751 - INFO - Client connected from 172.16.62.130:46688
+2026-12-14 19:11:16,752 - INFO - Received auth request for user 'bob' from 172.16.62.130:46688
+2026-12-14 19:11:16,752 - INFO - Authentication succeeded for 'bob' (172.16.62.130:46688)
+2026-12-14 19:11:17,756 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:11:17,762 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:11:23,772 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:11:23,782 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:11:29,792 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:11:29,799 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:11:35,808 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:11:35,816 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:11:41,826 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:11:41,833 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:11:47,841 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:11:47,848 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:11:53,857 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:11:53,864 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:11:59,872 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:11:59,877 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:12:05,887 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:12:05,895 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:12:11,905 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:12:11,912 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:12:11,913 - INFO - Client disconnected (172.16.62.130:46688) - code=1011, reason=

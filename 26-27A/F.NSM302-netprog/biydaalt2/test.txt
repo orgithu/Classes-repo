@@ -1,0 +1,206 @@
+orgdg@ubuntu:~/netprog-bd$ docker images
+                                                                   i Info →   U  In Use
+IMAGE                                 ID             DISK USAGE   CONTENT SIZE   EXTRA
+orgilest/host-monitor-client:latest   811e69624cf6        193MB         47.4MB        
+orgdg@ubuntu:~/netprog-bd$ ls
+config.json
+orgdg@ubuntu:~/netprog-bd$ ls
+cert.pem  config.json
+orgdg@ubuntu:~/netprog-bd$ nano config.json
+orgdg@ubuntu:~/netprog-bd$ docker run --rm --network=host \
+  -v "$(pwd)/config.json:/app/config.json:ro" \
+  -v "$(pwd)/cert.pem:/app/cert.pem:ro" \
+  orgilest/host-monitor-client:latest
+Traceback (most recent call last):
+  File "/app/client.py", line 122, in <module>
+    asyncio.run(ClientController().transmit())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/runners.py", line 196, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/runners.py", line 119, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 726, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/app/client.py", line 106, in transmit
+    async with websockets.connect(f"wss://{self.server}:{self.port}", ssl=ssl_ctx) as ws:
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/websockets/asyncio/client.py", line 576, in __aenter__
+    self.connection = await self
+                      ^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/websockets/asyncio/client.py", line 524, in connect
+    connection = await self.open_tcp_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/websockets/asyncio/client.py", line 445, in open_tcp_connection
+    _, connection = await loop.create_connection(factory, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1202, in create_connection
+    transport, protocol = await self._create_connection_transport(
+orgdg@ubuntu:~/netprog-bd$ docker run --rm --network=host \
+  --add-host=telemetry-server:172.16.62.1 \
+  -v "$(pwd)/config.json:/app/config.json:ro" \
+  -v "$(pwd)/cert.pem:/app/cert.pem:ro" \
+  orgilest/host-monitor-client:latest
+Traceback (most recent call last):
+  File "/app/client.py", line 122, in <module>
+    asyncio.run(ClientController().transmit())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/runners.py", line 196, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/runners.py", line 119, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 726, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/app/client.py", line 106, in transmit
+    async with websockets.connect(f"wss://{self.server}:{self.port}", ssl=ssl_ctx) as ws:
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/websockets/asyncio/client.py", line 576, in __aenter__
+    self.connection = await self
+                      ^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/websockets/asyncio/client.py", line 524, in connect
+    connection = await self.open_tcp_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/websockets/asyncio/client.py", line 445, in open_tcp_connection
+    _, connection = await loop.create_connection(factory, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1172, in create_connection
+    raise exceptions[0]
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1147, in create_connection
+    sock = await self._connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+        exceptions, addrinfo, laddr_infos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1046, in _connect_sock
+    await self.sock_connect(sock, address)
+  File "/usr/local/lib/python3.13/asyncio/selector_events.py", line 643, in sock_connect
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/selector_events.py", line 683, in _sock_connect_cb
+    raise OSError(err, f'Connect call failed {address}')
+ConnectionRefusedError: [Errno 111] Connect call failed ('172.16.62.1', 51543)
+orgdg@ubuntu:~/netprog-bd$ 3^C
+orgdg@ubuntu:~/netprog-bd$ ^C
+orgdg@ubuntu:~/netprog-bd$ docker run --rm --network=host   --add-host=telemetry-server:172.16.62.1   -v "$(pwd)/config.json:/app/config.json:ro"   -v "$(pwd)/cert.pem:/app/cert.pem:ro"   orgilest/host-monitor-client:latest
+Traceback (most recent call last):
+  File "/app/client.py", line 122, in <module>
+    asyncio.run(ClientController().transmit())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/runners.py", line 196, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/runners.py", line 119, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 726, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/app/client.py", line 106, in transmit
+    async with websockets.connect(f"wss://{self.server}:{self.port}", ssl=ssl_ctx) as ws:
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/websockets/asyncio/client.py", line 576, in __aenter__
+    self.connection = await self
+                      ^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/websockets/asyncio/client.py", line 524, in connect
+    connection = await self.open_tcp_connection()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/websockets/asyncio/client.py", line 445, in open_tcp_connection
+    _, connection = await loop.create_connection(factory, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1202, in create_connectorgdg@ubuntu:~/netprog-bd$ docker run --rm --network=host   --add-host=telemetry-server:172.16.62.1   -v "$(pwd)/config.json:/app/config.json:ro"   -v "$(pwd)/cert.pem:/app/cert.pem:ro"   orgilest/host-monitor-client:latest
+^CTraceback (most recent call last):
+Server: Authorized
+Server: ACK
+Server: ACK
+Server: ACK
+Server: ACK
+Server: ACK
+Server: ACK
+Server: ACK
+Server: ACK
+Server: ACK
+
+
+
+server: 
+
+orgdg@debian …/26-27A/F.NSM302-netprog/biydaalt2 on git:main $  scp cert.pem orgdg@172.16.62.130:/home/orgdg/netprog-bd/
+orgdg@172.16.62.130's password: 
+cert.pem                                                        100% 1172     2.6MB/s   00:00    
+orgdg@debian …/26-27A/F.NSM302-netprog/biydaalt2 on git:main $  python3 server.py          (base) 
+2026-12-14 19:11:10,821 - INFO - Server listening on wss://0.0.0.0:51543
+2026-12-14 19:11:16,751 - INFO - Client connected from 172.16.62.130:46688
+2026-12-14 19:11:16,752 - INFO - Received auth request for user 'bob' from 172.16.62.130:46688
+2026-12-14 19:11:16,752 - INFO - Authentication succeeded for 'bob' (172.16.62.130:46688)
+2026-12-14 19:11:17,756 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:11:17,762 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:11:23,772 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:11:23,782 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:11:29,792 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:11:29,799 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:11:35,808 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:11:35,816 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:11:41,826 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:11:41,833 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:11:47,841 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:11:47,848 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:11:53,857 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:11:53,864 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:11:59,872 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:11:59,877 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:12:05,887 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:12:05,895 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:12:11,905 - INFO - Received 'telemetry' from 172.16.62.130:46688
+2026-12-14 19:12:11,912 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-14 19:12:11,913 - INFO - Client disconnected (172.16.62.130:46688) - code=1011, reason=
+
+
+
+
+
+admin.py:
+orgdg@debian …/26-27A/F.NSM302-netprog/biydaalt2 on git:main $  python3 admin.py           (base) 
+
+[1] Add user  [2] Generate report  [3] Exit: 2
+Saved report.md
+
+[1] Add user  [2] Generate report  [3] Exit: 1
+New username: john
+New password: pass123
+User 'john' saved.
+
+[1] Add user  [2] Generate report  [3] Exit: 3
+
+
+report.md
+orgdg@debian …/26-27A/F.NSM302-netprog/biydaalt2 on git:main $  cat report.md              (base) 
+# Host Security & Telemetry Report
+Generated: 2026-12-14 19:16:19
+
+## 1. Host Resource Summary
+| Hostname | Samples | Avg CPU (%) | Peak CPU (%) | Avg RAM (%) | Avg Disk (%) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| debian | 4 | 11.75 | 14.5 | 52.62 | 50.45 |
+| ubuntu | 10 | 0.19 | 0.5 | 37.77 | 98.7 |
+
+## 2. Security Alerts
+| Timestamp | Hostname | Severity | Details |
+| :--- | :--- | :--- | :--- |
+| 2026-12-14 19:12:11 | ubuntu | **HIGH** | Disk usage is high |
+| 2026-12-14 19:12:05 | ubuntu | **HIGH** | Disk usage is high |
+| 2026-12-14 19:11:59 | ubuntu | **HIGH** | Disk usage is high |
+| 2026-12-14 19:11:53 | ubuntu | **HIGH** | Disk usage is high |
+| 2026-12-14 19:11:47 | ubuntu | **HIGH** | Disk usage is high |
+| 2026-12-14 19:11:41 | ubuntu | **HIGH** | Disk usage is high |
+| 2026-12-14 19:11:35 | ubuntu | **HIGH** | Disk usage is high |
+| 2026-12-14 19:11:29 | ubuntu | **HIGH** | Disk usage is high |
+| 2026-12-14 19:11:23 | ubuntu | **HIGH** | Disk usage is high |
+| 2026-12-14 19:11:17 | ubuntu | **HIGH** | Disk usage is high |
+| 2026-12-14 18:34:52 | debian | **CRITICAL** | Critical open ports: 21 |
+| 2026-12-14 18:34:46 | debian | **CRITICAL** | Critical open ports: 21 |
+| 2026-12-14 18:16:24 | debian | **CRITICAL** | Critical open ports: 21 |
+| 2026-12-14 18:16:18 | debian | **CRITICAL** | Critical open ports: 21 |
