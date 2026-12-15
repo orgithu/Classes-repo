@@ -23,18 +23,12 @@ Server-ийн TLS certificate-ийг client төхөөрөмж рүү хуулс
 командыг ажиллуулна:
 
 ```sh
-docker run --rm --init \
-  --pid=host \
-  --network=host \
-  -e SERVER=your-server-hostname \
-  -e PORT=51543 \
-  -e CLIENT_USERNAME=bob \
-  -e CLIENT_PASSWORD=your-password \
-  -e CERTIFICATE=/app/cert.pem \
-  -e HOST_ROOT=/host \
-  -v /:/host:ro \
-  -v "$PWD/cert.pem:/app/cert.pem:ro" \
+docker run --rm --network=host \
+  --add-host=telemetry-server:172.16.62.1 \
+  -v "$(pwd)/config.json:/app/config.json:ro" \
+  -v "$(pwd)/cert.pem:/app/cert.pem:ro" \
   orgilest/host-monitor-client:latest
+
 ```
 
 `SERVER` утгад server-т хандах боломжтой hostname эсвэл IP address-ийг оруулна.
@@ -47,3 +41,14 @@ Server-ийн `51543` port нь client төхөөрөмжөөс хандах б�
 Telemetry report-уудын хоорондын хүлээлгийн хугацааг `INTERVAL`-аар тохируулж
 болно (анхдагч утга: 5 секунд). Container ажиллах үед credentials болон
 certificate-ийг өгнө; эдгээр нь Docker image-д агуулагдахгүй.
+
+## Local dashboard
+
+Серверийн төхөөрөмж дээр `admin.py` ажиллуулаад `[3] Start dashboard` сонгоно.
+Дараа нь тухайн төхөөрөмжийн browser-оос `http://127.0.0.1:51515` хаягийг нээнэ.
+Dashboard нь host, сүүлийн 30 секундэд мэдээлэл ирсэн эсэх, telemetry-ийн
+статистик, сүүлийн alert болон `logs/server.log`-ийн сүүлийн мөрүүдийг 5 секунд
+тутам шинэчилж харуулна. Энэ нь зөвхөн тухайн серверийн localhost-д холбогдохоор
+тохируулагдсан.
+
+`[4] Exit` сонгоход dashboard server зогсоно.

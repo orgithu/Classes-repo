@@ -54,3 +54,261 @@
 2026-12-14 19:12:11,905 - INFO - Received 'telemetry' from 172.16.62.130:46688
 2026-12-14 19:12:11,912 - WARNING - Risk HIGH on ubuntu: Disk usage is high
 2026-12-14 19:12:11,913 - INFO - Client disconnected (172.16.62.130:46688) - code=1011, reason=
+2026-12-15 15:47:34,531 - INFO - Server listening on wss://0.0.0.0:51543
+2026-12-15 15:48:46,338 - INFO - Client connected from 172.16.62.130:42138
+2026-12-15 15:48:46,339 - INFO - Received auth request for user 'bob' from 172.16.62.130:42138
+2026-12-15 15:48:46,339 - INFO - Authentication succeeded for 'bob' (172.16.62.130:42138)
+2026-12-15 15:48:47,349 - INFO - Received 'telemetry' from 172.16.62.130:42138
+2026-12-15 15:48:47,357 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 15:48:53,377 - INFO - Received 'telemetry' from 172.16.62.130:42138
+2026-12-15 15:48:53,385 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 15:48:53,389 - INFO - Client disconnected (172.16.62.130:42138) - code=1011, reason=
+2026-12-15 16:34:35,679 - INFO - Server listening on wss://0.0.0.0:51543
+2026-12-15 16:34:41,327 - INFO - Client connected from 172.16.62.130:49300
+2026-12-15 16:34:41,329 - INFO - Received auth request for user 'bob' from 172.16.62.130:49300
+2026-12-15 16:34:41,330 - INFO - Authentication succeeded for 'bob' (172.16.62.130:49300)
+2026-12-15 16:34:42,341 - INFO - Received 'telemetry' from 172.16.62.130:49300
+2026-12-15 16:34:42,350 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:34:48,364 - INFO - Received 'telemetry' from 172.16.62.130:49300
+2026-12-15 16:34:48,374 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:34:50,185 - INFO - Client disconnected (172.16.62.130:49300) - code=1011, reason=
+2026-12-15 16:42:09,484 - INFO - Client connected from 172.16.62.130:53780
+2026-12-15 16:42:09,486 - INFO - Received auth request for user 'bob' from 172.16.62.130:53780
+2026-12-15 16:42:09,486 - INFO - Authentication succeeded for 'bob' (172.16.62.130:53780)
+2026-12-15 16:42:10,446 - INFO - Received 'telemetry' from 172.16.62.130:53780
+2026-12-15 16:42:10,493 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:42:16,047 - INFO - Received 'telemetry' from 172.16.62.130:53780
+2026-12-15 16:42:16,058 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:42:21,610 - INFO - Received 'telemetry' from 172.16.62.130:53780
+2026-12-15 16:42:21,619 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:42:27,213 - INFO - Received 'telemetry' from 172.16.62.130:53780
+2026-12-15 16:42:27,223 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:42:32,787 - INFO - Received 'telemetry' from 172.16.62.130:53780
+2026-12-15 16:42:32,794 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:42:38,377 - INFO - Received 'telemetry' from 172.16.62.130:53780
+2026-12-15 16:42:38,385 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:51:52,351 - INFO - Server listening on wss://0.0.0.0:51543
+2026-12-15 16:53:09,305 - INFO - Client connected from 172.16.62.130:50874
+2026-12-15 16:53:09,309 - INFO - Received auth request for user 'bob' from 172.16.62.130:50874
+2026-12-15 16:53:09,310 - INFO - Authentication succeeded for 'bob' (172.16.62.130:50874)
+2026-12-15 16:53:10,284 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:53:10,293 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:53:15,861 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:53:15,869 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:53:21,425 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:53:21,435 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:53:27,023 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:53:27,032 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:53:32,605 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:53:32,613 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:53:38,173 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:53:38,184 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:53:43,753 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:53:43,760 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:53:49,340 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:53:49,350 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:53:54,904 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:53:54,913 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:54:00,472 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:54:00,480 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:54:06,040 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:54:06,049 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:54:11,619 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:54:11,628 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:54:17,187 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:54:17,197 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:54:22,760 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:54:22,770 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:54:28,347 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:54:28,357 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:54:33,920 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:54:33,930 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:54:39,487 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:54:39,497 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:54:45,081 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:54:45,091 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:54:50,669 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:54:50,679 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:54:56,272 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:54:56,282 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:55:01,842 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:55:01,851 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:55:07,424 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:55:07,437 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:55:12,996 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:55:13,003 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:55:18,562 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:55:18,570 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:55:24,134 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:55:24,143 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:55:29,700 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:55:29,709 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:55:35,277 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:55:35,287 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:55:40,854 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:55:40,864 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:55:46,430 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:55:46,438 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:55:52,003 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:55:52,015 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:55:57,581 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:55:57,591 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:56:03,156 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:56:03,166 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:56:08,734 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:56:08,745 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:56:14,305 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:56:14,316 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:56:19,894 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:56:19,902 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:56:25,489 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:56:25,500 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:56:31,072 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:56:31,084 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:56:36,655 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:56:36,670 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:56:42,236 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:56:42,244 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:56:47,807 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:56:47,815 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:56:53,373 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:56:53,380 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:56:58,941 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:56:58,950 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:57:04,505 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:57:04,512 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:57:10,065 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:57:10,073 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:57:15,628 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:57:15,635 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:57:21,198 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:57:21,209 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:57:26,763 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:57:26,770 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:57:32,321 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:57:32,329 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:57:37,884 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:57:37,893 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:57:43,447 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:57:43,455 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:57:49,007 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:57:49,013 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:57:54,572 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:57:54,582 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:58:00,134 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:58:00,143 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:58:05,696 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:58:05,708 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:58:11,261 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:58:11,269 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:58:16,819 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:58:16,827 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:58:22,380 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:58:22,388 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:58:27,943 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:58:27,953 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:58:33,504 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:58:33,510 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:58:39,061 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:58:39,069 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:58:44,629 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:58:44,635 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:58:50,190 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:58:50,199 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:58:55,762 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:58:55,770 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:59:01,325 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:59:01,333 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:59:06,898 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:59:06,907 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:59:12,519 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:59:12,527 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:59:18,075 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:59:18,081 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:59:23,632 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:59:23,640 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:59:29,200 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:59:29,207 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:59:34,766 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:59:34,776 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:59:40,334 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:59:40,341 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:59:45,895 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:59:45,903 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:59:51,465 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:59:51,473 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 16:59:57,028 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 16:59:57,036 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:00:02,592 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:00:02,600 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:00:08,168 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:00:08,176 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:00:13,732 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:00:13,740 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:00:19,298 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:00:19,335 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:00:24,910 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:00:24,918 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:00:30,476 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:00:30,483 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:00:36,035 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:00:36,042 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:00:41,600 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:00:41,608 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:00:47,158 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:00:47,165 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:00:52,720 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:00:52,729 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:00:58,286 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:00:58,296 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:01:03,855 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:01:03,866 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:01:09,429 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:01:09,437 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:01:14,989 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:01:14,999 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:01:20,557 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:01:20,565 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:01:26,135 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:01:26,144 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:01:31,705 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:01:31,714 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:01:37,263 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:01:37,269 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:01:42,824 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:01:42,831 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:01:48,383 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:01:48,393 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:01:53,954 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:01:53,963 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:01:59,516 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:01:59,523 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:02:05,107 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:02:05,115 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:02:10,683 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:02:10,690 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:02:16,239 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:02:16,247 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:02:21,802 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:02:21,809 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:02:27,358 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:02:27,368 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:02:32,921 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:02:32,930 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:02:38,488 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:02:38,496 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:02:44,050 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:02:44,058 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:02:49,621 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:02:49,630 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:02:55,185 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:02:55,190 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:03:00,755 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:03:00,762 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:03:06,317 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:03:06,323 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:03:12,056 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:03:12,062 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:03:18,077 - INFO - Received 'telemetry' from 172.16.62.130:50874
+2026-12-15 17:03:18,082 - WARNING - Risk HIGH on ubuntu: Disk usage is high
+2026-12-15 17:03:19,845 - INFO - Client disconnected (172.16.62.130:50874) - code=1006, reason=
